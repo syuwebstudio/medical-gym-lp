@@ -227,6 +227,21 @@ h2{
   outline:2px solid #ffd600;
 }
 
+/* ===== Scroll Animation ===== */
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-up.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
 @media (max-width:768px){
   .hero h1 { font-size:28px; line-height:1.2; }
   .hero-inner { padding: 60px 18px; }

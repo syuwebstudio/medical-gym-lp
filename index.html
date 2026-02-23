@@ -8,6 +8,8 @@
   <meta name="description" content="夜勤・不規則勤務の医療職男性向けパーソナルジム。忙しくても体を変える専門プログラム。">
 
   <link rel="stylesheet" href="style.css">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://syuwebstudio.github.io/medical-gym-lp/">
 </head>
 
 <body>
@@ -26,13 +28,13 @@
     </p>
 
     <a href="#contact" class="cta-btn">
-      無料カウンセリング予約
+     無料相談はこちら
     </a>
   </div>
 </section>
 
 <!-- Problem -->
-<section class="problem">
+<section class="problem fade-up">
   <div class="container">
     <h2>こんな悩みありませんか？</h2>
     <ul>
@@ -44,7 +46,7 @@
 </section>
 
 <!-- Solution -->
-<section class="solution">
+<section class="solution fade-up">
   <div class="container">
     <h2>医療職に特化したボディメイク設計</h2>
     <p>
@@ -54,13 +56,13 @@
   </div>
 </section>
 
-<section class="mid-cta">
+<section class="mid-cta fade-up">
   <div class="container">
-    <a href="#contact" class="cta-btn">無料相談はこちら</a>
+    <a href="#contact" class="cta-btn">30秒で予約完了</a>
   </div>
 </section>
 
-<section class="voice">
+<section class="voice fade-up">
   <div class="container">
     <h2>お客様の声</h2>
 
@@ -76,7 +78,7 @@
 </section>
 
 <!-- Price -->
-<section class="price">
+<section class="price fade-up">
   <div class="container">
     <h2>料金プラン</h2>
     <p class="price-number">3ヶ月 198,000円</p>
@@ -85,7 +87,7 @@
   </div>
 </section>
 
-<section class="faq">
+<section class="faq fade-up">
   <div class="container">
     <h2>よくある質問</h2>
 
@@ -102,19 +104,19 @@
   </div>
 </section>
 
-<section class="final-cta">
+<section class="final-cta fade-up">
   <div class="container">
     <h2>まずは無料カウンセリングから</h2>
-    <a href="#contact" class="cta-btn">今すぐ予約する</a>
+    <a href="#contact" class="cta-btn">無料相談はこちら</a>
   </div>
 </section>
 
-<section id="contact" class="contact">
+<section id="contact" class="contact fade-up">
   <div class="container">
     <h2>お問い合わせ</h2>
     <p>無料カウンセリングをご希望の方は下記フォームよりご連絡ください。</p>
 
-    <form class="contact-form">
+    <form class="contact-form" action="#" method="post">
       <input type="text" placeholder="お名前" required>
       <input type="email" placeholder="メールアドレス" required>
       <textarea placeholder="ご相談内容" rows="5"></textarea>
@@ -122,6 +124,24 @@
     </form>
   </div>
 </section>
+
+
+
+<script>
+const fadeElements = document.querySelectorAll('.fade-up');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+}, {
+  threshold: 0.2
+});
+
+fadeElements.forEach(el => observer.observe(el));
+</script>
 
 </body>
 </html>
